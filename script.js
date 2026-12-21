@@ -1,18 +1,13 @@
-const art = document.querySelector('.hero-art img');
-const cards = document.querySelectorAll('.status-card');
-if (window.matchMedia('(pointer:fine)').matches) {
-  document.querySelector('.hero-art').addEventListener('pointermove', (event) => {
-    const rect = event.currentTarget.getBoundingClientRect();
-    const x = (event.clientX - rect.left) / rect.width - .5;
-    const y = (event.clientY - rect.top) / rect.height - .5;
-    art.style.transform = `translate(${x * 10}px, ${15 + y * 8}px)`;
-    cards.forEach((card, i) => card.style.translate = `${x * (i ? -12 : 16)}px ${y * (i ? -10 : 14)}px`);
-  });
+// Progressive decoration only; navigation and content work without JavaScript.
+const items = document.querySelectorAll('.feature-card, .card, .log-list article, .about');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      entry.target.classList.add('seen');
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.08 });
+  items.forEach(item => observer.observe(item));
+} else {
+  items.forEach(item => item.classList.add('seen'));
 }
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) entry.target.classList.add('seen');
-  });
-}, { threshold: .12 });
-document.querySelectorAll('.project,.note,.about').forEach(el => observer.observe(el));
