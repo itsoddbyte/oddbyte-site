@@ -121,7 +121,7 @@ dd { margin: 0px; font-size: 13px; color: var(--muted); line-height: 1.5; }
   .nav nav { display: none; }
   .hero { display: block; }
   .hero-copy { padding: 65px 20px; }
-  .hero h1 { font-size: clamp(61px, 19vw, 92px); }
+  .hero h1 { font-size: clamp(38px, 11.2vw, 68px); }
   .hero-panel { border-left: 0px; border-top: 1px solid var(--line); min-height: 600px; }
   .stats { grid-template-columns: 1fr 1fr; }
   .stats div:nth-child(2) { border-right: 0px; }

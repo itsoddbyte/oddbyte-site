@@ -15,6 +15,9 @@ Bu dosya `itsoddbyte/oddbyte-site` deposundaki önemli değişiklikleri kayıt a
 - `script.js` yalnızca progressive decoration için `IntersectionObserver` mantığına sadeleştirildi.
 - `README.md` güncel portföy v2 yapısını ve yerel önizleme adımlarını yansıtacak şekilde güncellendi.
 
+### Fixed
+- Mobil (`390px` ve altı) görünümde Hero `<h1>` (`"dönüştürüyorum."`) metninin sağ kenardan kesilmesini önlemek için `@media (max-width: 900px)` içinde `font-size: clamp(38px, 11.2vw, 68px)` düzeltmesi yapıldı (onaylı masaüstü tasarımı değişmedi).
+
 ### Preserved
 - Mevcut `404.html`, `fork-before-talk.html`, `why-oddbyte.html`, `oddbyte-character.png` ve `oddbyte-profile.png` dosyaları değiştirilmeden korundu.
 - Optimize edilmiş `oddbyte-character.webp` ve `oddbyte-profile.webp` varlıkları korundu.
