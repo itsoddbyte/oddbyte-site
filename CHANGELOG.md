@@ -10,6 +10,13 @@ Bu dosya `itsoddbyte/oddbyte-site` deposundaki önemli değişiklikleri kayıt a
 - Üst navigasyon bağlantıları için CSS tabanlı **aurora hover / focus-visible** efekti (`prefers-reduced-motion` destekli).
 
 ### Changed
+- Üst istatistik şeridinden `TR / ÖNCE YEREL` kaldırıldı; 3 sütunlu dengeli düzene geçildi.
+- `02 / BUILD LOG` bölümü yerine Substack (`https://substack.com/@itsoddbyte`) bağlantılı **`02 / DISPATCH`** e-posta bülteni bölümü eklendi; üst menü (`Bülten`), Hero bağlantısı ve Footer (`SUBSTACK`) güncellendi.
+- Üst soldaki `◒` karakteri yerine Oddbyte paletine (`#a934ff`, `#cfef3e`) uygun özgün geometrik piksel/altıgen inline SVG logo eklendi.
+- Tüm butonlar, bağlantılar, istatistik hücreleri, proje/lab kartları ve build log satırları için hover mikro-animasyonları eklendi (`@media (hover: hover)` ve `prefers-reduced-motion` uyumlu).
+- Alt iletişim (`--acid`) alanındaki başlık `Ship weird. / Break less.` olarak güncellendi.
+- Hero mor **spectral glass** gradyan arka planına daha akıcı 4 fazlı ışık/derinlik animasyonu (`spectral-light-drift`, `9s`) eklendi.
+- Giriş karakteri (`oddbyte-character.webp`) için yumuşak süzülme + mor parlaklık nefesi (`mascot-float`, `5.2s`) ve hover tepkisi eklendi (`prefers-reduced-motion` destekli).
 - `index.html` portföy v2 yapısına güncellendi (Türkçe-öncelikli başlıklar, proje kartları, build log, hakkımda ve iletişim bölümleri).
 - `styles.css` yeni spectral glass, lab diyagramları ve responsive kurallarla genişletildi.
 - `script.js` yalnızca progressive decoration için `IntersectionObserver` mantığına sadeleştirildi.
